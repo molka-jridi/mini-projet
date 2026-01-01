@@ -1,0 +1,902 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SportEvents  - Organisez vos Événements Sportifs</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap CSS -->
+     <link rel="stylesheet" href="index.css" >
+
+  
+</head>
+<body>
+    
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#accueil">
+                <i class="bi bi-trophy-fill"></i> SportEvents 
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="#accueil">Accueil</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#evenements">Événements</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#creer-evenement">Créer un Événement</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#participants">Participants</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#inscription">Inscription</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                    <li class="nav-item">
+                        <a href="#inscription" class="btn btn-inscription">S'inscrire</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="accueil" class="hero-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-12 hero-content text-center">
+                    <span class="badge-live">
+                        <i class="bi bi-broadcast"></i> Inscriptions Ouvertes
+                    </span>
+                    <h1 class="hero-title">Dépassez vos Limites</h1>
+                    <h2 class="hero-subtitle">Championnat 2025</h2>
+                    <p class="hero-description">
+                        Rejoignez les plus grands événements sportifs de l'année<br>
+                        Course • Cyclisme • Basketball • Football • Triathlon
+                    </p>
+                    <div class="mt-4">
+                        <a href="#inscription" class="btn btn-hero btn-primary-hero">
+                            <i class="bi bi-rocket-takeoff-fill"></i> S'inscrire Maintenant
+                        </a>
+                        <a href="#evenements" class="btn btn-hero btn-secondary-hero">
+                            <i class="bi bi-calendar-event"></i> Voir les Événements
+                        </a>
+                    </div>
+                    
+                    <!-- Stats -->
+                    <div class="row hero-stats g-4 mt-5">
+                        <div class="col-6 col-md-3">
+                            <div class="stat-box">
+                                <div class="stat-number">500+</div>
+                                <div class="stat-label">Participants</div>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-3">
+                            <div class="stat-box">
+                                <div class="stat-number">12</div>
+                                <div class="stat-label">Événements</div>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-3">
+                            <div class="stat-box">
+                                <div class="stat-number">8</div>
+                                <div class="stat-label">Sports</div>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-3">
+                            <div class="stat-box">
+                                <div class="stat-number">5</div>
+                                <div class="stat-label">Villes</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="text-center mb-5">
+                <span class="badge-section">À Propos</span>
+                <h2 class="section-title">Le Championnat SportEvents </h2>
+                <p class="section-subtitle">
+                    Une série d'événements conçus pour rassembler passionnés et professionnels
+                </p>
+            </div>
+
+            <!-- Objectives -->
+            <div class="row g-4 mb-5">
+                <div class="col-md-6 col-lg-3">
+                    <div class="objective-card">
+                        <div class="objective-icon">
+                            <i class="bi bi-bullseye"></i>
+                        </div>
+                        <h5>Promotion du Sport</h5>
+                        <p class="text-muted">Encourager la pratique sportive pour tous les niveaux</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="objective-card">
+                        <div class="objective-icon">
+                            <i class="bi bi-people-fill"></i>
+                        </div>
+                        <h5>Créer du Lien</h5>
+                        <p class="text-muted">Rassembler les sportifs dans une communauté dynamique</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="objective-card">
+                        <div class="objective-icon">
+                            <i class="bi bi-award-fill"></i>
+                        </div>
+                        <h5>Excellence Sportive</h5>
+                        <p class="text-muted">Des compétitions de qualité avec récompenses</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="objective-card">
+                        <div class="objective-icon">
+                            <i class="bi bi-lightning-charge-fill"></i>
+                        </div>
+                        <h5>Dépassement</h5>
+                        <p class="text-muted">Repousser vos limites personnelles</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sports Types -->
+            <div class="bg-white rounded-3 shadow-sm p-4 p-md-5 border">
+                <h3 class="text-center mb-4 fw-bold">Nos Disciplines Sportives</h3>
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-4">
+                        <div class="sport-card">
+                            <div class="sport-icon">🏃</div>
+                            <h5>Course à Pied</h5>
+                            <p class="mb-0 text-muted">Sprint, marathon, trail</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="sport-card">
+                            <div class="sport-icon">🚴</div>
+                            <h5>Cyclisme</h5>
+                            <p class="mb-0 text-muted">Route, VTT, piste</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="sport-card">
+                            <div class="sport-icon">🏊</div>
+                            <h5>Natation</h5>
+                            <p class="mb-0 text-muted">Piscine et eau libre</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="sport-card">
+                            <div class="sport-icon">⚽</div>
+                            <h5>Football</h5>
+                            <p class="mb-0 text-muted">Tournois amicaux</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="sport-card">
+                            <div class="sport-icon">🏀</div>
+                            <h5>Basketball</h5>
+                            <p class="mb-0 text-muted">3x3 et 5x5</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="sport-card">
+                            <div class="sport-icon">🎾</div>
+                            <h5>Tennis</h5>
+                            <p class="mb-0 text-muted">Simple et double</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Create Event Section -->
+    <section id="creer-evenement" class="registration-section">
+        <div class="container">
+            <div class="text-center mb-5">
+                <span class="badge-section">Créer un Événement</span>
+                <h2 class="section-title">Organisez Votre Propre Compétition</h2>
+                <p class="section-subtitle">
+                    Vous êtes organisateur ? Créez votre événement sportif en quelques clics
+                </p>
+            </div>
+
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <div class="form-container">
+                        <form id="createEventForm">
+                            <div class="row g-4">
+                                <!-- Informations de base -->
+                                <div class="col-12">
+                                    <div class="section-header">
+                                        <h5 class="mb-1"><i class="bi bi-info-circle-fill"></i> Informations de Base</h5>
+                                        <small>Renseignez les détails principaux de votre événement</small>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-8">
+                                    <label for="eventTitle" class="form-label">
+                                        <i class="bi bi-trophy-fill"></i> Nom de l'Événement *
+                                    </label>
+                                    <input type="text" class="form-control" id="eventTitle" placeholder="Ex: Marathon de Lyon 2025" required>
+                                </div>
+
+                                <div class="col-md-4">
+                                    <label for="eventCategory" class="form-label">
+                                        <i class="bi bi-tag-fill"></i> Catégorie *
+                                    </label>
+                                    <select class="form-control" id="eventCategory" required>
+                                        <option value="">Sélectionnez</option>
+                                        <option value="course">Course à pied</option>
+                                        <option value="cyclisme">Cyclisme</option>
+                                        <option value="natation">Natation</option>
+                                        <option value="football">Football</option>
+                                        <option value="basketball">Basketball</option>
+                                        <option value="tennis">Tennis</option>
+                                        <option value="triathlon">Triathlon</option>
+                                    </select>
+                                </div>
+
+                                <div class="col-12">
+                                    <label for="eventDescription" class="form-label">
+                                        <i class="bi bi-card-text"></i> Description *
+                                    </label>
+                                    <textarea class="form-control" id="eventDescription" rows="3" placeholder="Décrivez votre événement..." required></textarea>
+                                </div>
+
+                                <!-- Date et Lieu -->
+                                <div class="col-12 mt-4">
+                                    <div class="section-header">
+                                        <h5 class="mb-1"><i class="bi bi-calendar-check-fill"></i> Date et Lieu</h5>
+                                        <small>Quand et où se déroulera votre événement ?</small>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6">
+                                    <label for="eventDate" class="form-label">
+                                        <i class="bi bi-calendar-event"></i> Date *
+                                    </label>
+                                    <input type="date" class="form-control" id="eventDate" required>
+                                </div>
+
+                                <div class="col-md-6">
+                                    <label for="eventTime" class="form-label">
+                                        <i class="bi bi-clock-fill"></i> Heure *
+                                    </label>
+                                    <input type="time" class="form-control" id="eventTime" required>
+                                </div>
+
+                                <div class="col-md-8">
+                                    <label for="eventLocation" class="form-label">
+                                        <i class="bi bi-geo-alt-fill"></i> Lieu *
+                                    </label>
+                                    <input type="text" class="form-control" id="eventLocation" placeholder="Ex: Stade Olympique de Rades, tunis" required>
+                                </div>
+
+                                <div class="col-md-4">
+                                    <label for="eventCity" class="form-label">
+                                        <i class="bi bi-building"></i> Ville *
+                                    </label>
+                                    <input type="text" class="form-control" id="eventCity" placeholder="tunis" required>
+                                </div>
+
+                                <!-- Capacité -->
+                                <div class="col-12 mt-4">
+                                    <div class="section-header">
+                                        <h5 class="mb-1"><i class="bi bi-people-fill"></i> Capacité et Tarifs</h5>
+                                        <small>Nombre de participants et modalités</small>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-4">
+                                    <label for="eventCapacity" class="form-label">
+                                        <i class="bi bi-person-plus-fill"></i> Participants Max *
+                                    </label>
+                                    <input type="number" class="form-control" id="eventCapacity" placeholder="100" min="1" required>
+                                </div>
+
+                                <div class="col-md-4">
+                                    <label for="eventLevel" class="form-label">
+                                        <i class="bi bi-bar-chart-fill"></i> Niveau *
+                                    </label>
+                                    <select class="form-control" id="eventLevel" required>
+                                        <option value="">Sélectionnez</option>
+                                        <option value="debutant">Débutant</option>
+                                        <option value="intermediaire">Intermédiaire</option>
+                                        <option value="avance">Avancé</option>
+                                        <option value="tous">Tous niveaux</option>
+                                    </select>
+                                </div>
+
+                                <div class="col-md-4">
+                                    <label for="eventPrice" class="form-label">
+                                        <i class="bi bi-currency-euro"></i> Prix (€)
+                                    </label>
+                                    <input type="number" class="form-control" id="eventPrice" placeholder="0" min="0">
+                                </div>
+
+                                <!-- Contact -->
+                                <div class="col-12 mt-4">
+                                    <div class="section-header">
+                                        <h5 class="mb-1"><i class="bi bi-person-badge-fill"></i> Contact Organisateur</h5>
+                                        <small>Vos coordonnées de contact</small>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6">
+                                    <label for="organizerName" class="form-label">
+                                        <i class="bi bi-person-fill"></i> Nom *
+                                    </label>
+                                    <input type="text" class="form-control" id="organizerName" placeholder="Votre nom" required>
+                                </div>
+
+                                <div class="col-md-6">
+                                    <label for="organizerEmail" class="form-label">
+                                        <i class="bi bi-envelope-fill"></i> Email *
+                                    </label>
+                                    <input type="email" class="form-control" id="organizerEmail" placeholder="contact@exemple.com" required>
+                                </div>
+
+                                <div class="col-md-6">
+                                    <label for="organizerPhone" class="form-label">
+                                        <i class="bi bi-telephone-fill"></i> Téléphone
+                                    </label>
+                                    <input type="tel" class="form-control" id="organizerPhone" placeholder="+33 6 12 34 56 78">
+                                </div>
+
+                                <div class="col-md-6">
+                                    <label for="organizerWebsite" class="form-label">
+                                        <i class="bi bi-globe"></i> Site Web
+                                    </label>
+                                    <input type="url" class="form-control" id="organizerWebsite" placeholder="https://exemple.com">
+                                </div>
+
+                                <!-- Conditions -->
+                                <div class="col-12 mt-3">
+                                    <div class="info-alert">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" id="termsCheck" required>
+                                            <label class="form-check-label" for="termsCheck">
+                                                Je certifie être autorisé à organiser cet événement et accepte les conditions d'utilisation
+                                            </label>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Bouton -->
+                                <div class="col-12">
+                                    <button type="submit" class="btn btn-submit">
+                                        <i class="bi bi-check-circle-fill"></i> Créer Mon Événement
+                                    </button>
+                                </div>
+
+                                <!-- Success Message -->
+                                <div class="col-12">
+                                    <div id="successMessage" class="alert alert-success d-none">
+                                        <h6><i class="bi bi-check-circle-fill"></i> Événement créé avec succès !</h6>
+                                        <p class="mb-0">Votre événement sera visible dans la liste des événements.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Avantages -->
+            <div class="row g-4 mt-5">
+                <div class="col-md-3">
+                    <div class="advantage-box">
+                        <div style="font-size: 2.5rem; margin-bottom: 1rem;">🎯</div>
+                        <h6 class="fw-bold">Visibilité Maximale</h6>
+                        <p class="text-muted small mb-0">Votre événement vu par des milliers de sportifs</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="advantage-box">
+                        <div style="font-size: 2.5rem; margin-bottom: 1rem;">⚡</div>
+                        <h6 class="fw-bold">Gestion Simplifiée</h6>
+                        <p class="text-muted small mb-0">Gérez facilement les inscriptions</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="advantage-box">
+                        <div style="font-size: 2.5rem; margin-bottom: 1rem;">📊</div>
+                        <h6 class="fw-bold">Statistiques</h6>
+                        <p class="text-muted small mb-0">Suivez vos participants en temps réel</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="advantage-box">
+                        <div style="font-size: 2.5rem; margin-bottom: 1rem;">💬</div>
+                        <h6 class="fw-bold">Support 24/7</h6>
+                        <p class="text-muted small mb-0">Une équipe à votre écoute</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events Section -->
+    <section id="evenements" class="events-section">
+        <div class="container">
+            <div class="text-center mb-5">
+                <span class="badge-section">Événements</span>
+                <h2 class="section-title">Nos Prochaines Compétitions</h2>
+                <p class="section-subtitle">
+                    Choisissez parmi notre sélection d'événements sportifs
+                </p>
+            </div>
+
+            <div class="row g-4">
+                <!-- Event 1 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card event-card">
+                        <div style="position: relative;">
+                            <img src="https://images.unsplash.com/photo-1613936360976-8f35cf0e5461?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtYXJhdGhvbiUyMHJ1bm5pbmd8ZW58MXx8fHwxNzY2NDE2OTg1fDA&ixlib=rb-4.1.0&q=80&w=1080" class="card-img-top event-img" alt="Marathon">
+                            <span class="event-badge">Course</span>
+                        </div>
+                        <div class="card-body event-body">
+                            <h5 class="event-title">Marathon de tunis</h5>
+                            <div class="event-info">
+                                <i class="bi bi-calendar-event"></i>
+                                <span>15 Mars 2025 • 08:00</span>
+                            </div>
+                            <div class="event-info">
+                                <i class="bi bi-geo-alt-fill"></i>
+                                <span>tunis, Complexe sportif El Menzah</span>
+                            </div>
+                            <div class="event-info">
+                                <i class="bi bi-people-fill"></i>
+                                <span>250 participants</span>
+                            </div>
+                            <button class="btn btn-event mt-3">
+                                <i class="bi bi-rocket-takeoff"></i> S'inscrire
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Event 2 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card event-card">
+                        <div style="position: relative;">
+                            <img src="https://images.unsplash.com/photo-1616353352910-15d970ac020b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxiYXNrZXRiYWxsJTIwZ2FtZXxlbnwxfHx8fDE3NjYzNDEzNDF8MA&ixlib=rb-4.1.0&q=80&w=1080" class="card-img-top event-img" alt="Basketball">
+                            <span class="event-badge">Basketball</span>
+                        </div>
+                        <div class="card-body event-body">
+                            <h5 class="event-title">Tournoi Basketball 3x3</h5>
+                            <div class="event-info">
+                                <i class="bi bi-calendar-event"></i>
+                                <span>16 Mars 2025 • 14:00</span>
+                            </div>
+                            <div class="event-info">
+                                <i class="bi bi-geo-alt-fill"></i>
+                                <span>Complexe sportif El Menzah, tunis</span>
+                            </div>
+                            <div class="event-info">
+                                <i class="bi bi-people-fill"></i>
+                                <span>48 participants</span>
+                            </div>
+                            <button class="btn btn-event mt-3">
+                                <i class="bi bi-rocket-takeoff"></i> S'inscrire
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Event 3 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card event-card">
+                        <div style="position: relative;">
+                            <img src="https://images.unsplash.com/photo-1568495019994-e9f1045bf0ac?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzb2NjZXIlMjBmb290YmFsbCUyMG1hdGNofGVufDF8fHx8MTc2NjQxNjk4NXww&ixlib=rb-4.1.0&q=80&w=1080" class="card-img-top event-img" alt="Football">
+                            <span class="event-badge">Football</span>
+                        </div>
+                        <div class="card-body event-body">
+                            <h5 class="event-title">Match Football Amical</h5>
+                            <div class="event-info">
+                                <i class="bi bi-calendar-event"></i>
+                                <span>17 Mars 2025 • 16:00</span>
+                            </div>
+                            <div class="event-info">
+                                <i class="bi bi-geo-alt-fill"></i>
+                                <span>Stade Olympique de Rades, tunis</span>
+                            </div>
+                            <div class="event-info">
+                                <i class="bi bi-people-fill"></i>
+                                <span>120 participants</span>
+                            </div>
+                            <button class="btn btn-event mt-3">
+                                <i class="bi bi-rocket-takeoff"></i> S'inscrire
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Event 4 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card event-card">
+                        <div style="position: relative;">
+                            <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxjeWNsaW5nJTIwcmFjZXxlbnwxfHx8fDE3NjY0MTMzNjd8MA&ixlib=rb-4.1.0&q=80&w=1080" class="card-img-top event-img" alt="Cyclisme">
+                            <span class="event-badge">Cyclisme</span>
+                        </div>
+                        <div class="card-body event-body">
+                            <h5 class="event-title">Course Cycliste 50km</h5>
+                            <div class="event-info">
+                                <i class="bi bi-calendar-event"></i>
+                                <span>18 Mars 2025 • 09:00</span>
+                            </div>
+                            <div class="event-info">
+                                <i class="bi bi-geo-alt-fill"></i>
+                                <span>Lac de Tunis (berge), tunis</span>
+                            </div>
+                            <div class="event-info">
+                                <i class="bi bi-people-fill"></i>
+                                <span>80 participants</span>
+                            </div>
+                            <button class="btn btn-event mt-3">
+                                <i class="bi bi-rocket-takeoff"></i> S'inscrire
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Event 5 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card event-card">
+                        <div style="position: relative;">
+                            <img src="https://images.unsplash.com/photo-1766066015094-411db92be9bd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzcG9ydHMlMjBldmVudCUyMHJ1bm5pbmd8ZW58MXx8fHwxNzY2NDE2OTg0fDA&ixlib=rb-4.1.0&q=80&w=1080" class="card-img-top event-img" alt="Semi-marathon">
+                            <span class="event-badge">Course</span>
+                        </div>
+                        <div class="card-body event-body">
+                            <h5 class="event-title">Semi-marathon du Printemps</h5>
+                            <div class="event-info">
+                                <i class="bi bi-calendar-event"></i>
+                                <span>19 Mars 2025 • 07:30</span>
+                            </div>
+                            <div class="event-info">
+                                <i class="bi bi-geo-alt-fill"></i>
+                                <span>Parc du Belvédère, tunis</span>
+                            </div>
+                            <div class="event-info">
+                                <i class="bi bi-people-fill"></i>
+                                <span>150 participants</span>
+                            </div>
+                            <button class="btn btn-event mt-3">
+                                <i class="bi bi-rocket-takeoff"></i> S'inscrire
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Event 6 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card event-card">
+                        <div style="position: relative;">
+                            <img src="https://images.unsplash.com/photo-1613936360976-8f35cf0e5461?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtYXJhdGhvbiUyMHJ1bm5pbmd8ZW58MXx8fHwxNzY2NDE2OTg1fDA&ixlib=rb-4.1.0&q=80&w=1080" class="card-img-top event-img" alt="Triathlon">
+                            <span class="event-badge">Multi-sports</span>
+                        </div>
+                        <div class="card-body event-body">
+                            <h5 class="event-title">Triathlon Sprint</h5>
+                            <div class="event-info">
+                                <i class="bi bi-calendar-event"></i>
+                                <span>20 Mars 2025 • 10:00</span>
+                            </div>
+                            <div class="event-info">
+                                <i class="bi bi-geo-alt-fill"></i>
+                                <span>Parc du Belvédère, tunis</span>
+                            </div>
+                            <div class="event-info">
+                                <i class="bi bi-people-fill"></i>
+                                <span>60 participants</span>
+                            </div>
+                            <button class="btn btn-event mt-3">
+                                <i class="bi bi-rocket-takeoff"></i> S'inscrire
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Participants Section -->
+    <section id="participants" class="participants-section">
+        <div class="container">
+            <div class="text-center mb-5">
+                <span class="badge-section">Participants</span>
+                <h2 class="section-title">Nos Athlètes Inscrits</h2>
+                <p class="section-subtitle">
+                    Découvrez la liste des participants aux différentes compétitions
+                </p>
+            </div>
+
+            <!-- Stats -->
+            <div class="row g-4 mb-5">
+                <div class="col-md-3">
+                    <div class="stats-card">
+                        <h4 class="fw-bold">12</h4>
+                        <p class="text-muted mb-0">Total Participants</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="stats-card">
+                        <h4 class="fw-bold">2 🥇</h4>
+                        <p class="text-muted mb-0">Médailles d'Or</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="stats-card">
+                        <h4 class="fw-bold">2 🥈</h4>
+                        <p class="text-muted mb-0">Médailles d'Argent</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="stats-card">
+                        <h4 class="fw-bold">2 🥉</h4>
+                        <p class="text-muted mb-0">Médailles de Bronze</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Table -->
+            <div class="participant-table">
+                <div class="table-responsive">
+                    <table class="table mb-0">
+                        <thead>
+                            <tr>
+                                <th>#</th>
+                                <th>Nom</th>
+                                <th>Prénom</th>
+                                <th>Compétition</th>
+                                <th class="text-center">Distinction</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>1</td>
+                                <td><strong>Jebali</strong></td>
+                                <td>Semah</td>
+                                <td>Marathon de tunis</td>
+                                <td class="text-center">🥇</td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td><strong>Demmak</strong></td>
+                                <td>Thamer</td>
+                                <td>Course Cycliste 50km</td>
+                                <td class="text-center">🥈</td>
+                            </tr>
+                            <tr>
+                                <td>3</td>
+                                <td><strong>Beji</strong></td>
+                                <td>Jannet</td>
+                                <td>Tournoi Basketball 3x3</td>
+                                <td class="text-center">🥉</td>
+                            </tr>
+                            <tr>
+                                <td>4</td>
+                                <td><strong>Kemal</strong></td>
+                                <td>Louay</td>
+                                <td>Match de Football Amical</td>
+                                <td class="text-center">-</td>
+                            </tr>
+                            <tr>
+                                <td>5</td>
+                                <td><strong>Raoudi</strong></td>
+                                <td>Emna</td>
+                                <td>Semi-marathon du Printemps</td>
+                                <td class="text-center">-</td>
+                            </tr>
+                            <tr>
+                                <td>6</td>
+                                <td><strong>Rimel</strong></td>
+                                <td>Anouer</td>
+                                <td>Triathlon Sprint</td>
+                                <td class="text-center">🥇</td>
+                            </tr>
+                            <tr>
+                                <td>7</td>
+                                <td><strong>Dhaoudi</strong></td>
+                                <td>Leila</td>
+                                <td>Marathon de tunis</td>
+                                <td class="text-center">-</td>
+                            </tr>
+                            <tr>
+                                <td>8</td>
+                                <td><strong>Melki</strong></td>
+                                <td>Mahdi</td>
+                                <td>Course Cycliste 50km</td>
+                                <td class="text-center">🥈</td>
+                            </tr>
+                            <tr>
+                                <td>9</td>
+                                <td><strong>Soussi</strong></td>
+                                <td>Khaled</td>
+                                <td>Tournoi Basketball 3x3</td>
+                                <td class="text-center">-</td>
+                            </tr>
+                            <tr>
+                                <td>10</td>
+                                <td><strong>Hmammami</strong></td>
+                                <td>Hedi</td>
+                                <td>Match de Football Amical</td>
+                                <td class="text-center">🥉</td>
+                            </tr>
+                            <tr>
+                                <td>11</td>
+                                <td><strong>Zmerli</strong></td>
+                                <td>Adem</td>
+                                <td>Semi-marathon du Printemps</td>
+                                <td class="text-center">-</td>
+                            </tr>
+                            <tr>
+                                <td>12</td>
+                                <td><strong>Jebali</strong></td>
+                                <td>Ala</td>
+                                <td>Triathlon Sprint</td>
+                                <td class="text-center">-</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration Section -->
+    <section id="inscription" class="registration-section">
+        <div class="container">
+            <div class="text-center mb-5">
+                <span class="badge-section">Inscription</span>
+                <h2 class="section-title">Inscrivez-vous Maintenant</h2>
+                <p class="section-subtitle">
+                    Remplissez le formulaire pour participer à nos événements
+                </p>
+            </div>
+
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="form-container">
+                        <form id="registrationForm">
+                            <div class="row g-4">
+                                <div class="col-md-6">
+                                    <label for="nom" class="form-label">
+                                        <i class="bi bi-person-fill"></i> Nom *
+                                    </label>
+                                    <input type="text" class="form-control" id="nom" placeholder="Votre nom" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="prenom" class="form-label">
+                                        <i class="bi bi-person-fill"></i> Prénom *
+                                    </label>
+                                    <input type="text" class="form-control" id="prenom" placeholder="Votre prénom" required>
+                                </div>
+                                <div class="col-12">
+                                    <label for="email" class="form-label">
+                                        <i class="bi bi-envelope-fill"></i> Email *
+                                    </label>
+                                    <input type="email" class="form-control" id="email" placeholder="votre.email@exemple.com" required>
+                                </div>
+                                <div class="col-12">
+                                    <label for="evenement" class="form-label">
+                                        <i class="bi bi-calendar-event"></i> Événement *
+                                    </label>
+                                    <select class="form-control" id="evenement" required>
+                                        <option value="">Sélectionnez un événement</option>
+                                        <option value="marathon">Marathon de tunis</option>
+                                        <option value="basketball">Tournoi Basketball 3x3</option>
+                                        <option value="football">Match de Football Amical</option>
+                                        <option value="cyclisme">Course Cycliste 50km</option>
+                                        <option value="semi-marathon">Semi-marathon du Printemps</option>
+                                        <option value="triathlon">Triathlon Sprint</option>
+                                    </select>
+                                </div>
+                                <div class="col-12">
+                                    <div class="info-alert">
+                                        <strong><i class="bi bi-info-circle-fill"></i> Note :</strong>
+                                        Vous recevrez un email de confirmation avec tous les détails.
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <button type="submit" class="btn btn-submit">
+                                        <i class="bi bi-send-fill"></i> Envoyer Mon Inscription
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Advantages -->
+            <div class="row g-4 mt-5">
+                <div class="col-md-4">
+                    <div class="advantage-box">
+                        <div style="font-size: 2.5rem; margin-bottom: 1rem;">🎫</div>
+                        <h6 class="fw-bold">Confirmation Immédiate</h6>
+                        <p class="text-muted small mb-0">Recevez votre dossard par email</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="advantage-box">
+                        <div style="font-size: 2.5rem; margin-bottom: 1rem;">🎁</div>
+                        <h6 class="fw-bold">Goodies Offerts</h6>
+                        <p class="text-muted small mb-0">T-shirt et médaille inclus</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="advantage-box">
+                        <div style="font-size: 2.5rem; margin-bottom: 1rem;">📸</div>
+                        <h6 class="fw-bold">Photos Professionnelles</h6>
+                        <p class="text-muted small mb-0">Immortalisez votre performance</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="d-flex align-items-center mb-3">
+                        <div style="width: 50px; height: 50px; background: var(--primary-color); border-radius: 10px; display: flex; align-items: center; justify-content: center; margin-right: 1rem;">
+                            <i class="bi bi-trophy-fill" style="font-size: 1.5rem; color: white;"></i>
+                        </div>
+                        <div>
+                            <h5 class="mb-0" style="color: white;">SportEvents </h5>
+                            <p class="mb-0 small">Votre passion, notre mission</p>
+                        </div>
+                    </div>
+                    <p class="small">Organisateur d'événements sportifs de référence en France.</p>
+                </div>
+                
+                <div class="col-lg-2 col-md-6">
+                    <h5>Navigation</h5>
+                    <a href="#accueil">Accueil</a>
+                    <a href="#evenements">Événements</a>
+                    <a href="#participants">Participants</a>
+                    <a href="#inscription">Inscription</a>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <h5>Contact</h5>
+                    <p class="small"><i class="bi bi-envelope-fill"></i> contact@sportevents.tn</p>
+                    <p class="small"><i class="bi bi-telephone-fill"></i> +216 71 100 200</p>
+                    <p class="small"><i class="bi bi-geo-alt-fill"></i> 123 Avenue des Sports<br>75001 Tunis</p>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <h5>Suivez-nous</h5>
+                    <div class="social-icons mt-3">
+                        <a href="#" class="social-icon"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="social-icon"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="bi bi-twitter"></i></a>
+                        <a href="#" class="social-icon"><i class="bi bi-linkedin"></i></a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom text-center">
+                <p class="mb-0 small">© 2025 SportEvents . Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
